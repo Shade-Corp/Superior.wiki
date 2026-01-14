@@ -1,0 +1,1 @@
+Welcome to the Superior wiki! This is literally just for me, you, and you. Idk what we'll put here. I'm putting a wiki on how to use github as well as github practice. Please use the obsidian for the love of god.
